@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-white text-gray-900; }  /* Force light base for mobile contrast */
+}
